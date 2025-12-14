@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>摄影作品展示</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">摄影视界</a>
+            <ul class="nav-links">
+                <li><a href="#home">首页</a></li>
+                <li><a href="#gallery">作品集</a></li>
+                <li><a href="#about">关于我</a></li>
+                <li><a href="#contact">联系</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 英雄区域 -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>捕捉<span class="highlight">瞬间</span>，留存<span class="highlight">永恒</span></h1>
+            <p>用镜头记录世界的美好，每一张照片都是一个故事</p>
+            <a href="#gallery" class="btn">浏览作品</a>
+        </div>
+        <div class="hero-image">
+            <div class="image-frame">
+                <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb" alt="风景摄影">
+            </div>
+        </div>
+    </section>
+
+    <!-- 作品集 -->
+    <section class="gallery-section" id="gallery">
+        <div class="container">
+            <h2>作品集</h2>
+            <p class="section-subtitle">精选摄影作品展示</p>
+            
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">全部</button>
+                <div class="filter-with-upload">
+                    <button class="filter-btn" data-filter="nature">自然风光</button>
+                    <a href="#" class="upload-link" data-category="nature">上传图片</a>
+                </div>
+                <div class="filter-with-upload">
+                    <button class="filter-btn" data-filter="portrait">人像摄影</button>
+                    <a href="#" class="upload-link" data-category="portrait">上传图片</a>
+                </div>
+                <div class="filter-with-upload">
+                    <button class="filter-btn" data-filter="urban">城市建筑</button>
+                    <a href="#" class="upload-link" data-category="urban">上传图片</a>
+                </div>
+                <div class="filter-with-upload">
+                    <button class="filter-btn" data-filter="macro">微距摄影</button>
+                    <a href="#" class="upload-link" data-category="macro">上传图片</a>
+                </div>
+            </div>
+            
+            <div class="gallery-grid">
+                <!-- 图片将通过JavaScript动态加载 -->
+            </div>
+            
+            <div class="load-more">
+                <button class="btn" id="loadMore">加载更多</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 关于我 -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="about-content">
+                <h2>关于摄影师</h2>
+                <p>我是一名热爱摄影的视觉创作者，专注于捕捉生活中的美好瞬间。拥有超过8年的摄影经验，擅长风景、人像和纪实摄影。</p>
+                <p>我相信每一张照片都有其独特的故事，我的目标是通过镜头将这些故事呈现给观众。</p>
+                <div class="stats">
+                    <div class="stat">
+                        <h3>500+</h3>
+                        <p>作品拍摄</p>
+                    </div>
+                    <div class="stat">
+                        <h3>50+</h3>
+                        <p>满意客户</p>
+                    </div>
+                    <div class="stat">
+                        <h3>8年</h3>
+                        <p>摄影经验</p>
+                    </div>
+                </div>
+            </div>
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1568602471122-7832951cc4c5" alt="摄影师">
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系 -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <h2>联系我</h2>
+            <p class="section-subtitle">欢迎咨询摄影相关事宜</p>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>邮箱</h3>
+                            <p>photography@example.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>电话</h3>
+                            <p>+86 138 0000 0000</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>地址</h3>
+                            <p>中国 • 上海</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="contact-form">
+                    <input type="text" placeholder="您的姓名" required>
+                    <input type="email" placeholder="您的邮箱" required>
+                    <textarea placeholder="您的留言..." rows="5" required></textarea>
+                    <button type="submit" class="btn">发送消息</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>摄影视界</h3>
+                    <p>用镜头记录美好，用心呈现视觉艺术</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-weixin"></i></a>
+                        <a href="#"><i class="fab fa-weibo"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>快速链接</h3>
+                    <ul>
+                        <li><a href="#home">首页</a></li>
+                        <li><a href="#gallery">作品集</a></li>
+                        <li><a href="#about">关于我</a></li>
+                        <li><a href="#contact">联系</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>服务</h3>
+                    <ul>
+                        <li><a href="#">商业摄影</a></li>
+                        <li><a href="#">人像摄影</a></li>
+                        <li><a href="#">活动跟拍</a></li>
+                        <li><a href="#">后期修图</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 摄影视界. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 图片模态框 -->
+    <div class="modal" id="imageModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <img id="modalImage" src="" alt="">
+            <div class="image-info">
+                <h3 id="imageTitle"></h3>
+                <p id="imageDesc"></p>
+                <p id="imageDate"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 上传图片模态框 -->
+    <div class="modal" id="uploadModal">
+        <div class="modal-content upload-modal-content">
+            <span class="close-upload-modal">&times;</span>
+            <h2>上传图片</h2>
+            <p class="upload-category-info">上传到: <span id="uploadCategoryLabel">自然风光</span></p>
+            
+            <form id="uploadForm">
+                <div class="form-group">
+                    <label for="imageTitleInput">图片标题</label>
+                    <input type="text" id="imageTitleInput" placeholder="请输入图片标题" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="imageDescription">图片描述</label>
+                    <textarea id="imageDescription" placeholder="请输入图片描述" rows="3" required></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label for="imageTags">标签 (用逗号分隔)</label>
+                    <input type="text" id="imageTags" placeholder="例如: 自然, 日出, 山脉">
+                </div>
+                
+                <div class="form-group">
+                    <label for="imageDateInput">拍摄日期</label>
+                    <input type="month" id="imageDateInput" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="imageFile">选择图片文件</label>
+                    <div class="file-upload-area" id="fileUploadArea">
+                        <i class="fas fa-cloud-upload-alt"></i>
+                        <p>点击或拖拽文件到此处上传</p>
+                        <p class="file-format-info">支持 JPG, PNG, GIF 格式，最大 5MB</p>
+                        <input type="file" id="imageFile" accept=".jpg,.jpeg,.png,.gif" required>
+                    </div>
+                    <div class="file-preview" id="filePreview"></div>
+                </div>
+                
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-upload">上传图片</button>
+                    <button type="button" class="btn btn-cancel" id="cancelUpload">取消</button>
+                </div>
+            </form>
+            
+            <div class="upload-note">
+                <p><i class="fas fa-info-circle"></i> 上传的图片将经过审核后显示在对应分类中</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
